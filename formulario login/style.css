@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(75, 75, 214, 0.582);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 24px;
+
+}
+img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+label{
+    color: white;
+}
+.contenedor{
+    width: 650px;
+    margin: 4rem auto;
+    border: 2px solid orangered;
+
+}
+input[type="text"], input[type="password"], input[type="submit"]{
+    width: 100%;
+    font-size: 25px;
+
+}
+form{
+    padding: 1.4rem;
+}
+input[type="submit"]{
+    margin-top: 1.7rem;
+    background-color: brown;
+    padding: 1rem;
+    color:white;
+    border-radius: 20px;
+
+}
+input[type="submit"]:hover{
+    background-color: white;
+    color: black;
+    cursor:cell ;
+}
+.comun{
+    text-decoration:none ;
+    color:red;
+    display: block;
+    text-align: center;
+}
+.registro{
+    margin-top:1rem;
+    background-color: aquamarine;
+    padding: 0.6rem;
+    border-radius: 15px;
+
+}
+.encabezado{
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
